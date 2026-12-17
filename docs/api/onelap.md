@@ -5,9 +5,11 @@
 ## 1. 登录（签名认证）
 
 ```
-POST https://www.onelap.cn/api/login
+POST https://u.onelap.cn/api/login
 Content-Type: application/json
 ```
+
+2026-12-17 实测，`www.onelap.cn/api/login` 仍能登录成功，但返回的 token 用于 `u.onelap.cn` 的 `capability_list` 和 `list` 都会收到 HTTP 403。登录和活动查询应共用 `u.onelap.cn`。
 
 **请求头（签名三件套）：**
 

@@ -36,7 +36,6 @@ class OnelapApiTest {
         api = OnelapApi(
             client = HttpClientProvider.client,
             json = HttpClientProvider.json,
-            loginBaseUrl = base,
             apiBaseUrl = base,
             nonceProvider = { "abcdef0123456789" },
             timestampProvider = { 1751443200L },

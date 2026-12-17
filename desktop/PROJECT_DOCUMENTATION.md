@@ -414,7 +414,7 @@ chmod 644 config.properties
 #### 2. 网络连接问题
 ```bash
 # 测试API连通性
-curl -I https://www.onelap.cn/api/login
+curl -I https://u.onelap.cn/api/login
 curl -I https://ridelife.giant.com.cn/index.php/api/login
 ```
 
@@ -533,7 +533,7 @@ chmod 755 /path/to/storage/
 #### 顽鹿运动相关接口
 | 接口 | 地址 | 方法 | 用途 |
 |------|------|------|------|
-| 本人登录 | https://www.onelap.cn/api/login | POST | 获取认证令牌（需nonce/timestamp/sign签名头） |
+| 本人登录 | https://u.onelap.cn/api/login | POST | 获取认证令牌（需nonce/timestamp/sign签名头） |
 | 活动列表 | https://u.onelap.cn/api/otm/ride_record/list | POST | 按日期范围分页获取骑行活动列表 |
 | 活动详情 | https://u.onelap.cn/api/otm/ride_record/analysis/{id} | GET | 获取活动详情（含fitUrl） |
 | 文件下载 | https://u.onelap.cn/api/otm/ride_record/analysis/fit_content/{fitUrl的Base64} | GET | 下载FIT文件 |

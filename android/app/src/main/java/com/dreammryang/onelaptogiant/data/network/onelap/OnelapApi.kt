@@ -55,7 +55,7 @@ data class RidingRecord(val fitUrl: String? = null)
 class OnelapApi(
     private val client: OkHttpClient,
     private val json: Json,
-    private val loginBaseUrl: String = "https://www.onelap.cn",
+    // www 站点登录返回的 token 会被 u 站点的活动接口拒绝，登录和活动查询共用同一站点。
     private val apiBaseUrl: String = "https://u.onelap.cn",
     private val nonceProvider: () -> String = { OnelapSign.nonce() },
     private val timestampProvider: () -> Long = { System.currentTimeMillis() / 1000 },
@@ -75,7 +75,7 @@ class OnelapApi(
             put("password", passwordMd5)
         }
         val request = Request.Builder()
-            .url("$loginBaseUrl/api/login")
+            .url("$apiBaseUrl/api/login")
             .header("nonce", nonce)
             .header("timestamp", timestamp.toString())
             .header("sign", OnelapSign.sign(account, passwordMd5, nonce, timestamp))
