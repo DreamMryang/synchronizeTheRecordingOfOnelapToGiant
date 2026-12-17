@@ -37,6 +37,7 @@ Java 8 编写的常驻后台程序，适合挂在电脑或服务器上定时同�
 
 ## 共享文档
 
+- [Android 发布说明](docs/releases/) — 从 [v1.1.1](docs/releases/android-v1.1.1.md) 起，每次发布前将说明保存为 `docs/releases/android-v<版本号>.md`，随版本提交。创建 GitHub Release 时用 `--notes-file` 引用该文件。
 - [`docs/api/`](docs/api/) — 顽鹿 / 捷安特接口契约（各端实现的统一依据）
 - [`docs/design/multi-client-sync.md`](docs/design/multi-client-sync.md) — 跨端去重设计
 
